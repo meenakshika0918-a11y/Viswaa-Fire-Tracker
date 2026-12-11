@@ -1,0 +1,9 @@
+fire_detection_node:
+  ros__parameters:
+    model_path: "/home/mka/viswaa_fire_tracker/src/fire_distance_tracker/models/best.pt"
+    confidence: 0.40
+    depth_scale: 0.001
+
+    rgb_topic: "/camera/color/image_raw"
+    depth_topic: "/camera/depth/image_raw"
+    camera_info_topic: "/camera/color/camera_info"
