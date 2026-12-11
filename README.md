@@ -125,35 +125,33 @@ viswaa_fire_tracker/
 +-- log/                               # Colcon build logs
 |
 +-- src/
-    |
-    +-- fire_distance_tracker/
-        |
-        +-- config/
-        |   +-- fire_detection.yaml
-        |
-        +-- fire_distance_tracker/
-        |   +-- __init__.py
-        |   +-- depth_processor.py
-        |   +-- fire_detection_node.py
-        |   +-- model_inference.py
-        |
-        +-- launch/
-        |   +-- fire_detection.launch.py
-        |
-        +-- models/
-        |   +-- best.pt
-        |
-        +-- resource/
-        |   +-- fire_distance_tracker
-        |
-        +-- test/
-        |   +-- test_copyright.py
-        |   +-- test_flake8.py
-        |   +-- test_pep257.py
-        |
-        +-- package.xml
-        +-- setup.cfg
-        +-- setup.py
+    └── fire_distance_tracker
+    ├── config
+    │   └── fire_detection.yaml
+    ├── fire_distance_tracker
+    │   ├── depth_processor.py
+    │   ├── fire_detection_node.py
+    │   ├── __init__.py
+    │   ├── model_inference.py
+    │   └── __pycache__
+    │       ├── depth_processor.cpython-310.pyc
+    │       ├── fire_detection_node.cpython-310.pyc
+    │       ├── __init__.cpython-310.pyc
+    │       └── model_inference.cpython-310.pyc
+    ├── launch
+    │   └── fire_detection.launch.py
+    ├── models
+    │   └── best.pt
+    ├── package.xml
+    ├── resource
+    │   └── fire_distance_tracker
+    ├── setup.cfg
+    ├── setup.py
+    └── test
+        ├── test_copyright.py
+        ├── test_flake8.py
+        └── test_pep257.py
+
 ```
 
 ### Important Files
