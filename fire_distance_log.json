@@ -1,0 +1,95 @@
+{
+    "detections": [
+        {
+            "timestamp": "2026-12-11T17:28:32.362365+05:30",
+            "detection": "fire",
+            "confidence": 0.504,
+            "distance_m": 0.315,
+            "distance_cm": 31.5
+        },
+        {
+            "timestamp": "2026-12-11T17:28:33.553501+05:30",
+            "detection": "fire",
+            "confidence": 0.797,
+            "distance_m": 0.214,
+            "distance_cm": 21.4
+        },
+        {
+            "timestamp": "2026-12-11T17:28:47.081555+05:30",
+            "detection": "fire",
+            "confidence": 0.453,
+            "distance_m": 0.23,
+            "distance_cm": 23.0
+        },
+        {
+            "timestamp": "2026-12-11T17:28:47.284753+05:30",
+            "detection": "fire",
+            "confidence": 0.533,
+            "distance_m": 0.268,
+            "distance_cm": 26.8
+        },
+        {
+            "timestamp": "2026-12-11T17:28:47.600497+05:30",
+            "detection": "fire",
+            "confidence": 0.412,
+            "distance_m": 0.317,
+            "distance_cm": 31.7
+        },
+        {
+            "timestamp": "2026-12-11T17:28:47.921573+05:30",
+            "detection": "fire",
+            "confidence": 0.405,
+            "distance_m": 0.356,
+            "distance_cm": 35.6
+        },
+        {
+            "timestamp": "2026-12-11T17:28:48.203201+05:30",
+            "detection": "fire",
+            "confidence": 0.452,
+            "distance_m": 0.363,
+            "distance_cm": 36.3
+        },
+        {
+            "timestamp": "2026-12-11T17:28:48.351957+05:30",
+            "detection": "fire",
+            "confidence": 0.401,
+            "distance_m": 0.364,
+            "distance_cm": 36.4
+        },
+        {
+            "timestamp": "2026-12-11T17:28:49.206879+05:30",
+            "detection": "fire",
+            "confidence": 0.401,
+            "distance_m": 0.382,
+            "distance_cm": 38.2
+        },
+        {
+            "timestamp": "2026-12-11T17:28:49.393562+05:30",
+            "detection": "fire",
+            "confidence": 0.409,
+            "distance_m": 0.387,
+            "distance_cm": 38.7
+        },
+        {
+            "timestamp": "2026-12-11T17:28:49.482070+05:30",
+            "detection": "fire",
+            "confidence": 0.461,
+            "distance_m": 0.393,
+            "distance_cm": 39.3
+        },
+        {
+            "timestamp": "2026-12-11T17:28:49.750759+05:30",
+            "detection": "fire",
+            "confidence": 0.473,
+            "distance_m": 0.4,
+            "distance_cm": 40.0
+        },
+        {
+            "timestamp": "2026-12-11T17:28:50.490252+05:30",
+            "detection": "fire",
+            "confidence": 0.404,
+            "distance_m": 0.322,
+            "distance_cm": 32.2
+        }
+    ]
+}
